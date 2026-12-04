@@ -21,10 +21,6 @@
 **Tools**
 - Git, GitHub
 
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=wooya6615&show_icons=true&theme=radical)
-
 ### 🔥 Projects
 
 - **ALCP** - 개인 맞춤형 ETF 포트폴리오 관리 플랫폼 (팀 프로젝트, DB 설계 및 퀀트 로직 담당)
