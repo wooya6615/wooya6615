@@ -5,9 +5,6 @@
 
 ### 🛠 Tech Stack
 
-**Language**
-- Java, Python, C, C++
-
 **Backend**
 - Java, Python, C, C++
 - MySQL
